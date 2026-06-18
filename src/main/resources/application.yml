@@ -1,0 +1,13 @@
+spring:
+  data:
+    redis:
+      host: ${SPRING_REDIS_HOST:localhost}
+      port: ${SPRING_REDIS_PORT:6379}
+
+rate-limiter:
+  capacity: ${RATE_LIMITER_CAPACITY:10}
+  window-seconds: ${RATE_LIMITER_WINDOW_SECONDS:60}
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
